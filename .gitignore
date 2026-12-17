@@ -1,0 +1,19 @@
+# Keep your local recordings, app data and device logs private.
+private/
+*.obb
+*.apk
+*.ipa
+*.bin
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.pklg
+*.pcap*
+*.log
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
