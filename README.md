@@ -1,5 +1,7 @@
 # LEGO Mario Custom Voice
 
+**English** · [Русский](./README.ru.md)
+
 **Give your LEGO Mario any short voice-over you like, in any language.** Record a greeting in your own voice, say a child's name, or give the figure a new way to say goodnight.
 
 I wanted LEGO Mario to greet my son in Russian. I tried the iPhone route first, but the repackaged app wouldn't launch. On Android, the sounds were in a separate file. I changed two recordings, kept the official app installed and ran its **Restore** feature. The new voice came out of the figure's own speaker.
